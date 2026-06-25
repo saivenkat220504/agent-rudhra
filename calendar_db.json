@@ -1,17 +1,7 @@
 {
-    "9c4d4d61": {
-        "title": "Test MCP Event",
-        "event_time": "2026-05-01 10:00:00",
-        "description": "Testing"
-    },
-    "a7cb291e": {
-        "title": "Internal Exam",
-        "event_time": "2026-04-26 19:00:00",
-        "description": ""
-    },
-    "6c3e3f33": {
-        "title": "Project Meeting",
-        "event_time": "2026-04-26 19:20:00",
+    "4585705d": {
+        "title": "Movie",
+        "event_time": "2026-05-09 18:00:00",
         "description": ""
     }
 }

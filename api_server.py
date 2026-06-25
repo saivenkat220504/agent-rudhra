@@ -163,7 +163,7 @@ async def rag_qry(body: dict):
                 except Exception as e:
                     print(f"Tavily search in RAG failed: {e}")
 
-            p = f"Context from Document: {' '.join(d.page_content for d in docs)[:2000]}{web_context}\n\nQ: {q}\n\nInstructions: Answer the question accurately using the provided context. If the document doesn't contain the answer and Web Results are available, use the Web Results to provide a 100% accurate, up-to-date answer."
+            p = f"Context from Document: {' '.join(d.page_content for d in docs)[:2000]}\n\nQ: {q}\n\nInstructions:\n1. If the 'Context from Document' contains the answer to the question, generate a detailed and exact answer using ONLY that context.\n2. If the answer is NOT present in the 'Context from Document', you MUST output exactly 'not found in document' and nothing else. DO NOT use your internal knowledge, and DO NOT use any other information."
             
             async for ck in rag_llm.astream(p):
                 if ck.content:
