@@ -1,6 +1,11 @@
 # Student Assistant Agentic AI
 
-**Rudhra** is a state-of-the-art AI ecosystem designed to be a professional Research & Operations Assistant. It combines a powerful FastAPI backend, a cinematic Streamlit interface, and a modern Next.js frontend to provide a comprehensive suite of AI-driven capabilities—from advanced RAG (Retrieval-Augmented Generation) to real-time web search and autonomous operation management.
+**Rudhra** is an intelligent, multimodal **Student Assistant Agentic AI** built on a **LangGraph** unified agent controller, combining a **FastAPI** backend, a **Streamlit** interface, and a **Next.js** web frontend. It empowers students and learners with:
+
+- **Multimodal Input Processing**: Accepts text, images (Vision Model), voice (Speech-to-Text), and multilingual queries (Translation Pipeline).
+- **RAG & Semantic Retrieval**: Indexes study materials and PDFs in a **FAISS** vector database for accurate, context-aware Q&A.
+- **Academic Planning & Exam Evaluation**: Tracks study schedules with dual **PostgreSQL** sync and evaluates exam sheets using **OCR + OpenCV**.
+- **Real-Time Search & MCP Tools**: Routes queries to **Tavily Web Search** and executes actions across **GitHub, Filesystem, and Calendar** via MCP, backed by persistent **Context Memory** and **GPT-4o-mini**.
 
 ---
 
