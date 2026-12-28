@@ -1,6 +1,6 @@
 # Student Assistant Agentic AI
 
-**Rudhra** is an intelligent, multimodal **Student Assistant Agentic AI** built on a **LangGraph** unified agent controller, combining a **FastAPI** backend, a **Streamlit** interface, and a **Next.js** web frontend. It empowers students and learners with:
+**Rudhra** is an intelligent, multimodal **Student Assistant Agentic AI** built on a **LangGraph** unified agent controller, combining a **FastAPI** backend with a **Next.js** web frontend. It empowers students and learners with:
 
 - **Multimodal Input Processing**: Accepts text, images (Vision Model), voice (Speech-to-Text), and multilingual queries (Translation Pipeline).
 - **RAG & Semantic Retrieval**: Indexes study materials and PDFs in a **FAISS** vector database for accurate, context-aware Q&A.
@@ -76,7 +76,12 @@ source myenv/bin/activate  # On Windows use `myenv\Scripts\activate`
 pip install -r requirements.txt
 
 # Configure environment variables
-# Create a .env file based on the project requirements
+# Create a .env file with the following keys:
+# OPENAI_API_KEY=your_openai_key
+# GEMINI_API_KEY=your_gemini_key
+# NVIDIA_API_KEY=your_nvidia_key
+# TAVILY_API_KEY=your_tavily_key
+# DATABASE_URL=postgresql://user:password@localhost:5432/rudhra
 ```
 
 ### 2. Frontend Setup (Next.js)
@@ -91,10 +96,13 @@ npm run dev
 uvicorn api_server:app --reload --port 8001
 ```
 
-### 4. Running the Streamlit Interface
-```bash
-streamlit run frontend.py
-```
+---
+
+## 💡 Sample Use Cases
+
+- **Study & RAG Q&A**: *"Summarize Chapter 4 from my uploaded DBMS PDF and generate 5 practice MCQs."*
+- **Exam Evaluation**: *"Grade my uploaded answer sheet against the rubric and highlight missing key points."*
+- **Academic Planning & MCP**: *"Schedule my OS revision for tomorrow at 6 PM in my calendar and fetch the latest syllabus updates."*
 
 ---
 
@@ -102,7 +110,6 @@ streamlit run frontend.py
 
 - `api_server.py`: The heart of the system, exposing REST & Streaming endpoints.
 - `backend.py`: The LangGraph-based agent logic and tool definitions.
-- `frontend.py`: The Streamlit-based user interface.
 - `ingest_service.py`: PDF processing and FAISS indexing pipeline.
 - `rag.py`: RAG logic and LLM configurations.
 - `rudhra-ui/`: The modern Next.js frontend application.
@@ -112,4 +119,4 @@ streamlit run frontend.py
 ---
 
 ## 🛡️ License
-Proprietary and Confidential. Designed by saivenkat2024 for Rudhra Intelligence Labs.
+Licensed under the **MIT License**.
