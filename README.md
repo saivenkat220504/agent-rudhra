@@ -50,13 +50,13 @@
 - **Core**: Python, FastAPI
 - **AI Orchestration**: LangChain, LangGraph
 - **Vector Database**: FAISS
-- **Models**: OpenAI (GPT-4o-mini), Gemini (Transcription), NVIDIA (Vision/LLM)
+- **Models**: OpenAI (`GPT-4o-mini`), Gemini (Transcription), NVIDIA (Vision/LLM)
 - **Database**: PostgreSQL (via Psycopg), JSON-based persistent states
 
 ### **Frontend**
-- **Streamlit**: A high-performance, feature-rich "Operations Center."
-- **Next.js**: A modern, responsive web UI located in `/rudhra-ui`.
-- **Styling**: Vanilla CSS with cinematic animations and rich aesthetics.
+- **Streamlit**: A high-performance, feature-rich "Operations Center"
+- **Next.js**: A modern, responsive web UI located in `/rudhra-ui`
+- **Styling**: Vanilla CSS with cinematic animations and rich aesthetics
 
 ---
 
