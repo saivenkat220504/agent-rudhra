@@ -10,6 +10,12 @@
 
 ---
 
+## 🎥 Project Video Demo
+
+[Watch Project Video Demo](https://drive.google.com/file/d/1AdV224gysBi6f2WudED3WiIeIxm5R4jK/view?usp=sharing)
+
+---
+
 ## 🚀 Key Features
 
 ### 1. 📚 Advanced RAG Mode (Chat with PDF)
