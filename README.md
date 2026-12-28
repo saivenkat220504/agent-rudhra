@@ -6,39 +6,7 @@
 
 ## 🏗️ Project Architecture
 
-```mermaid
-flowchart TD
-    UI[User Input] -->|submit| MIP[Multimodal Input Processing]
-    MIP -->|image| VM[Vision Model]
-    MIP -->|voice| STT[Speech-to-Text]
-    MIP -->|language| TP[Translation Pipeline]
-
-    VM -->|analyze| UAC[Unified Agent Controller<br/>LangGraph Agent]
-    STT -->|transcribe| UAC
-    TP -->|translate| UAC
-
-    UAC -->|memory| CM[Context Memory]
-    CM -->|context| LLM[LLM<br/>GPT-4o-mini]
-    LLM -->|generate| FR[Final Response]
-
-    UAC -->|route| HQR[Heuristic Query Router]
-    HQR -->|search| TWS[Tavily Web Search]
-    TWS -->|results| UAC
-
-    UAC -->|plan| APS[Academic Planning System]
-    APS -->|sync| DPS[Dual PostgreSQL Sync]
-
-    UAC -->|execute| MCP[MCP Tool Execution]
-    MCP -->|tools| GFC[GitHub / Filesystem /<br/>Calendar]
-
-    UAC -->|evaluate| EE[Exam Evaluation]
-    EE -->|extract| OCR[OCR + OpenCV]
-
-    UAC -->|retrieve| RAG[RAG Pipeline]
-    RAG -->|store| FAISS[FAISS Vector DB]
-    FAISS -->|search| SR[Semantic Retrieval]
-    SR -->|augment| UAC
-```
+![Project Architecture](assets/architecture.jpg)
 
 ---
 
