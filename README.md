@@ -54,7 +54,6 @@
 - **Database**: PostgreSQL (via Psycopg), JSON-based persistent states
 
 ### **Frontend**
-- **Streamlit**: A high-performance, feature-rich "Operations Center"
 - **Next.js**: A modern, responsive web UI located in `/rudhra-ui`
 - **Styling**: Vanilla CSS with cinematic animations and rich aesthetics
 
